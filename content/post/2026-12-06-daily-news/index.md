@@ -186,3 +186,12 @@ image:
 | 9 | [forthespada/CS-Books](https://github.com/forthespada/CS-Books) | 28,192 | 🤖 [llama-3.3-70b-versatile] 该项目是一个计算机书籍和学习资源的集合，涵盖了多种编程语言、数据结构、操作系统、数据库等方面的经典书籍和学习资料。 |
 | 10 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 109,341 | 🤖 [llama-3.3-70b-versatile] 该项目是一个每周五发布的科技爱好者周刊，分享科技相关的新闻、文章和资源。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-06 07:36 UTC
+
