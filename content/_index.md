@@ -44,7 +44,7 @@ sections:
       title: 🛠️ 工具介绍
       subtitle: '我用过的开源工具 + 自研工具 + 项目收藏 - 点击卡片查看详细介绍'
       text: '每个工具都附带核心定位 / 使用场景 / 亮点局限 / GitHub 链接。'
-      count: 12
+      count: 13
       filters:
         folders:
           - tools
