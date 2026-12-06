@@ -186,3 +186,12 @@ image:
 | 9 | [Rockyzsu/stock](https://github.com/Rockyzsu/stock) | 9,221 | 🤖 [llama-3.3-70b-versatile] 该项目提供一个30天的量化交易学习计划，通过持续更新的内容帮助用户掌握量化交易的知识和技能。 |
 | 10 | [OI-wiki/OI-wiki](https://github.com/OI-wiki/OI-wiki) | 27,275 | 🤖 [llama-3.3-70b-versatile] 该项目是一个在线维基，旨在为OI（信息学奥林匹克）和ICPC（国际大学生程序设计竞赛）提供一个综合的知识和资源平台。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-07 07:44 UTC
+
