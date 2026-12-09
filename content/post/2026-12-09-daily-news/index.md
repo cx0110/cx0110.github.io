@@ -192,3 +192,12 @@ image:
 | 9 | [maotoumao/MusicFree](https://github.com/maotoumao/MusicFree) | 29,427 | 🤖 [llama-3.3-70b-versatile] 该项目是一个免费的音乐播放器，支持插件化和定制化，且无广告。 |
 | 10 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 109,533 | 🤖 [llama-3.3-70b-versatile] 该项目是一个每周五发布的科技爱好者周刊，分享科技相关的新闻、文章和资源。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-09 11:01 UTC
+
