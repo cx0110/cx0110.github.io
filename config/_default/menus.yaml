@@ -15,7 +15,7 @@ main:
     url: tags/
     weight: 30
   - name: 🎵 口琴简谱
-    url: https://cx0110.github.io/harmonica-site/
+    url: /tools/harmonica/
     weight: 35
   - name: Uses
     url: uses/
