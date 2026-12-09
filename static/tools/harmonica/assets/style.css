@@ -4,11 +4,15 @@
     --accent:#b3442e; --accent2:#2f6f6b; --hl:#ffe9a8; --card:#ffffff;
     --shadow:0 1px 2px rgba(40,35,25,.06), 0 8px 24px rgba(40,35,25,.06);
   }
-  @media (prefers-color-scheme: dark){
-    :root{ --paper:#1a1917; --ink:#ece7dc; --sub:#a29b8e; --line:#3a372f;
-           --accent:#e58268; --accent2:#7fc6c0; --hl:#4a3f1c; --card:#232220;
-           --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35); }
+  /* 深色只在手动切换时启用（默认浅色，不跟随系统） */
+  :root[data-theme="dark"]{
+    color-scheme: dark;
+    --paper:#17181c; --ink:#e9e5db; --sub:#a39d92; --line:#35383f;
+    --accent:#e08a6a; --accent2:#7fc6c0; --hl:#4a3f1c; --card:#1e2025;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
   }
+  /* 谱面永远用纸白，深色主题下也不把音符反白 */
+  :root[data-theme="dark"] .sheet{ background:#fffdf7; --ink:#20201d; --sub:#6d6a63; --line:#d9d2c4; }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
   body{
@@ -104,6 +108,16 @@
   .topnav .brand:hover{color:var(--accent)}
   .topnav .crumb{font-size:12.5px;color:var(--sub);letter-spacing:.04em}
   .topnav .crumb::before{content:'/';margin-right:12px;color:var(--line)}
+  .nav-grow{flex:1}
+  .theme-btn{font-family:inherit;font-size:12.5px;color:var(--ink);background:var(--card);
+             border:1px solid var(--line);border-radius:999px;padding:5px 13px;cursor:pointer}
+  .theme-btn:hover{border-color:var(--accent);color:var(--accent)}
+  /* 原曲试听链接 */
+  .listen{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:13px}
+  .listen-label{color:var(--sub)}
+  .listen a{color:var(--accent2);text-decoration:none;border-bottom:1px solid transparent}
+  .listen a:hover{border-bottom-color:currentColor}
+  .listen-hint{color:var(--sub);font-size:11.5px}
 
   /* 曲库卡片 */
   .song-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:22px}
@@ -127,6 +141,9 @@
   .result-count{font-size:12.5px;color:var(--sub)}
 
   @media print{
+    :root, :root[data-theme="dark"]{
+      --paper:#fff; --ink:#111; --sub:#555; --line:#ccc; --card:#fff; --shadow:none;
+    }
     .topnav,#editCard,footer,.controls,.no-print{display:none!important}
     body{background:#fff}
     .wrap{max-width:none;padding:0}

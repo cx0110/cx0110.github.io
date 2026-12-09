@@ -294,6 +294,11 @@
   function init(){
     document.title = '《' + song.title + '》· 口琴简谱';
     el('songTitle').textContent = '《' + song.title + '》· 口琴简谱';
+    el('listen').innerHTML = '<span class="listen-label">听原曲</span>'
+      + '<a href="https://music.163.com/#/search/m/?s=' + encodeURIComponent(song.title + ' ' + (song.artist || '')) + '" target="_blank" rel="noopener">网易云音乐</a>'
+      + '<a href="https://search.bilibili.com/all?keyword=' + encodeURIComponent(song.title + ' ' + (song.artist || '')) + '" target="_blank" rel="noopener">B 站</a>'
+      + '<a href="https://www.youtube.com/results?search_query=' + encodeURIComponent(song.title + ' ' + (song.artist || '')) + '" target="_blank" rel="noopener">YouTube</a>'
+      + '<span class="listen-hint">站点不存音频，点链接到各平台自己放</span>';
     el('songSub').innerHTML = '<b>' + esc(song.artist) + '</b>' + (song.year ? ' · ' + song.year : '')
       + (song.work ? ' · ' + esc(song.work) : '')
       + (song.credits ? '<br>' + esc(song.credits) : '')
