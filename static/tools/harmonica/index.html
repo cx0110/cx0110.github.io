@@ -50,7 +50,7 @@
 <script src="assets/songs.js"></script>
 <script>
 (function(){
-  var songs = window.SONGS || [];
+  var songs = (window.SONGS || []).slice().reverse();   /* 新加的排在数组末尾 → 反过来就是最新在前 */
   var box = document.getElementById('songList');
   var countEl = document.getElementById('resultCount');
   var chipsEl = document.getElementById('chips');
