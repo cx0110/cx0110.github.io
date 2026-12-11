@@ -84,16 +84,16 @@
   .clines{font-size:12.5px;line-height:1.9;color:var(--ink);font-family:Georgia,"Songti SC",serif}
 
   /* ---------- 说明 ---------- */
-  .notes-area{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  /* align-items:start：卡片各按内容高度，不再被同行最高的那张撑成大片空白 */
+  .notes-area{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;align-items:start}
   .info{padding:16px 18px;font-size:13.5px;line-height:1.75}
   .info h3{margin:0 0 8px;font-size:15px;color:var(--accent)}
   .info p{margin:6px 0}
   .info a{color:var(--accent2)}
   .info code{background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:12px}
   .info ul{margin:6px 0;padding-left:18px}
-  .kv{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:12.5px}
-  .kv span:nth-child(odd){color:var(--sub)}
   .lyrics{white-space:pre-line;font-size:13px;line-height:1.9;color:var(--ink)}
+  .lyrics .ch{display:block;color:var(--accent);font-weight:600;margin-top:8px}
   textarea#editor{width:100%;min-height:150px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;line-height:1.5}
   .hidden{display:none}
   .hint{font-size:12px;color:var(--sub);margin-top:6px}

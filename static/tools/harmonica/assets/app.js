@@ -50,6 +50,14 @@
   }
   function keyName(pc){ return C.KEY_NAME[pc] || 'C'; }
 
+  /* 没有内容的卡片整张藏掉，别在页面上留一个空框 */
+  function setBlock(id, html){
+    var box = el(id);
+    box.innerHTML = html || '';
+    var card = box.closest('.card');
+    if(card) card.classList.toggle('hidden', !String(html || '').trim());
+  }
+
   /* ---------------- 谱面渲染 ---------------- */
   function build(opts){
     var src = {
@@ -306,9 +314,10 @@
     el('crumb').textContent = song.artist + ' · ' + song.title;
     el('sheetTitle').textContent = song.title;
     el('sheetArtist').textContent = song.artist + (song.year ? ' · ' + song.year : '');
-    el('songInfo').innerHTML = (song.info || []).map(function(p){ return '<p>' + esc(p) + '</p>'; }).join('');
-    el('lyrics').innerHTML = (song.lyrics || '');
-    el('ref').innerHTML = song.ref || '';
+    /* info 在 songs.js 里就是写好的 HTML 段落，直接用，别转义 */
+    el('songInfo').innerHTML = (song.info || []).map(function(p){ return '<p>' + p + '</p>'; }).join('');
+    setBlock('lyrics', song.lyrics);
+    setBlock('ref', song.ref);
     el('refTitle').textContent = song.refTitle || '原版对照';
     el('refSource').textContent = song.refSource || '';
     el('editor').value = state.raw;
