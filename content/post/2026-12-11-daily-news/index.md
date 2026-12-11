@@ -189,3 +189,12 @@ image:
 | 9 | [HIllya51/LunaTranslator](https://github.com/HIllya51/LunaTranslator) | 14,593 | 🤖 [llama-3.3-70b-versatile] 该项目是一个视觉小说翻译器，用于帮助用户翻译和理解视觉小说中的文本内容。 |
 | 10 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 109,706 | 🤖 [llama-3.3-70b-versatile] 该项目是一个每周五发布的科技爱好者周刊，分享科技相关的新闻、文章和资源。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-11 16:43 UTC
+
