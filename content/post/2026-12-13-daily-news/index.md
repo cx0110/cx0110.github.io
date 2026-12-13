@@ -195,3 +195,12 @@ image:
 | 9 | [shadow1ng/fscan](https://github.com/shadow1ng/fscan) | 14,895 | 🤖 [llama-3.3-70b-versatile] 该项目是一款内网综合扫描工具，实现一键自动化、全方位的漏洞扫描。 |
 | 10 | [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) | 6,090 | 🤖 [llama-3.3-70b-versatile] 该项目是一个基于PHP的二次元发卡系统源码，提供个人发卡、动漫发卡等功能。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-13 15:11 UTC
+
