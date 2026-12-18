@@ -188,3 +188,12 @@ image:
 | 9 | [whyour/qinglong](https://github.com/whyour/qinglong) | 20,195 | 🤖 [llama-3.3-70b-versatile] 这个项目是一个支持多种编程语言（Python3、JavaScript、Shell、Typescript）的定时任务管理平台。 |
 | 10 | [higress-group/higress](https://github.com/higress-group/higress) | 9,995 | 🤖 [llama-3.3-70b-versatile] Higress是一个原生支持AI的API网关，用于管理和代理AI服务的请求和响应。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-19 05:25 UTC
+
