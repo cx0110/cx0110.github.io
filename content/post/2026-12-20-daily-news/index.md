@@ -182,3 +182,12 @@ image:
 | 9 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 48,420 | 🤖 [llama-3.3-70b-versatile] CowAgent是一个基于大模型的AI助理项目，能够主动思考、任务规划、访问外部资源、创造和执行技能，并支持多平台接入和多种模型选择。 |
 | 10 | [d2l-ai/d2l-zh](https://github.com/d2l-ai/d2l-zh) | 83,045 | 🤖 [llama-3.3-70b-versatile] 该项目提供了一个可运行、可讨论的深度学习教程平台，面向中文读者，用于教学和学习深度学习知识。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-20 04:42 UTC
+
