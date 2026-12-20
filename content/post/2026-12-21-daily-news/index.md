@@ -182,3 +182,12 @@ image:
 | 9 | [lss233/kirara-ai](https://github.com/lss233/kirara-ai) | 19,647 | 🤖 可 DIY 的 多模态 AI 聊天机器人 \| 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 \| 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI \| 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 \| |
 | 10 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 62,850 | 🤖 [llama-3.3-70b-versatile] 该项目旨在创建一个中国独立开发者项目列表，用于分享和展示各个开发者的作品和项目。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-21 04:54 UTC
+
