@@ -193,3 +193,12 @@ image:
 | 9 | [iDvel/rime-ice](https://github.com/iDvel/rime-ice) | 20,901 | 🤖 [llama-3.3-70b-versatile] 该项目为Rime输入法提供了一个名为“雾凇拼音”的配置方案，包含长期维护的简体中文词库。 |
 | 10 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 111,194 | 🤖 [llama-3.3-70b-versatile] 该项目是一个每周五发布的科技爱好者周刊，分享科技相关的新闻、文章和资源。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-25 06:20 UTC
+
