@@ -196,3 +196,12 @@ image:
 | 9 | [immersive-translate/immersive-translate](https://github.com/immersive-translate/immersive-translate) | 20,292 | 🤖 [llama-3.3-70b-versatile] 该项目是一个浏览器扩展，能够实现网页、输入框、PDF、Epub、字幕文件和TXT文件等多种格式的双语翻译。 |
 | 10 | [LorisYounger/VPet](https://github.com/LorisYounger/VPet) | 7,421 | 🤖 [llama-3.3-70b-versatile] 该项目是一个开源的虚拟桌宠模拟器，可以内置到任何WPF应用程序中，为用户提供虚拟的桌面宠物体验。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-29 09:21 UTC
+
