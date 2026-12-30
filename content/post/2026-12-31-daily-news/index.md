@@ -198,3 +198,12 @@ image:
 | 9 | [shadow1ng/fscan](https://github.com/shadow1ng/fscan) | 14,956 | 🤖 [llama-3.3-70b-versatile] 该项目是一款内网综合扫描工具，实现一键自动化、全方位的漏洞扫描。 |
 | 10 | [jaywcjlove/linux-command](https://github.com/jaywcjlove/linux-command) | 37,462 | 🤖 [llama-3.3-70b-versatile] 该项目是一个Linux命令大全搜索工具，提供Linux命令手册、详解、学习和搜集功能。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2026-12-31 07:04 UTC
+
