@@ -192,3 +192,12 @@ image:
 | 9 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 28,283 | 🤖 [llama-3.3-70b-versatile] LangBot是一个生产级的多平台智能机器人开发平台，支持多种即时通讯软件和AI模型的集成。 |
 | 10 | [higress-group/higress](https://github.com/higress-group/higress) | 10,060 | 🤖 [llama-3.3-70b-versatile] Higress是一个原生支持AI的API网关，用于管理和代理AI服务的请求和响应。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2027-01-01 06:57 UTC
+
