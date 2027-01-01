@@ -193,3 +193,12 @@ image:
 | 9 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 28,442 | 🤖 [llama-3.3-70b-versatile] LangBot是一个生产级的多平台智能机器人开发平台，支持多种即时通讯软件和AI模型的集成。 |
 | 10 | [wanglin2/mind-map](https://github.com/wanglin2/mind-map) | 13,366 | 🤖 [llama-3.3-70b-versatile] 这个项目是一个强大的思维导图工具，能够帮助用户创建和组织思维导图。 |
 
+
+---
+
+## 🔥 OSSInsight 技术热点
+
+
+每日自动更新 GitHub 热门项目精选，由 AI (Groq) 辅助分析。
+> 更新时间: 2027-01-02 06:59 UTC
+
